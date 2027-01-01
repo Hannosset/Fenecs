@@ -1,0 +1,37 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Folder Name="/dev_guide/">
+    <Project Path="../developer_guide/dev_guide_C#/dev_guide_C#.csproj" Id="7ccd35a5-03ca-41c5-89d6-b1553a7abb35">
+      <BuildDependency Project="../lib/crypt/fenecs.vcxproj" />
+    </Project>
+    <Project Path="../developer_guide/dev_guide_C/dev_guide_C.vcxproj" Id="19a0f93c-76d9-4866-8fa4-13d64de24069">
+      <BuildDependency Project="../lib/crypt/fenecs.vcxproj" />
+    </Project>
+    <Project Path="../developer_guide/dev_guide_CPP/dev_guide_CPP.vcxproj" Id="fe88e5f9-00e3-4014-b9b4-cd52744a6a2a">
+      <BuildDependency Project="../lib/crypt/fenecs.vcxproj" />
+    </Project>
+  </Folder>
+  <Folder Name="/inc/">
+    <File Path="../inc/crypt.h" />
+    <File Path="../inc/cstdhdr.h" />
+    <File Path="../inc/return_code.h" />
+  </Folder>
+  <Folder Name="/inc/crypt/">
+    <File Path="../inc/crypt/avx.h" />
+    <File Path="../inc/crypt/crc64.h" />
+    <File Path="../inc/crypt/fenecs.h" />
+    <File Path="../inc/crypt/hash256.h" />
+    <File Path="../inc/crypt/hash512.h" />
+    <File Path="../inc/crypt/trivium.h" />
+  </Folder>
+  <Folder Name="/Test/">
+    <Project Path="../test/benchmark/benchmark.vcxproj" Id="c763d26c-895b-40be-8b79-34e5d033523c" />
+    <Project Path="../test/RegressionTest/RegressionTest.vcxproj" Id="e510e58c-ff1e-450a-9e15-e1df1fc90caf">
+      <BuildDependency Project="../lib/crypt/fenecs.vcxproj" />
+    </Project>
+  </Folder>
+  <Project Path="../lib/crypt/fenecs.vcxproj" Id="8514b3b6-203c-48e9-ba8e-7a8c9827c5d7" />
+</Solution>

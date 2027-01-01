@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="10_cumulative_sums.c" />
+    <ClCompile Include="11_random_excursion.c" />
+    <ClCompile Include="12_random_excursion_variant.c" />
+    <ClCompile Include="14_linear_complexity.c" />
+    <ClCompile Include="16_lempel_ziv.c" />
+    <ClCompile Include="1_freq_monobit.c" />
+    <ClCompile Include="2_block_frequency.c" />
+    <ClCompile Include="3DES.c" />
+    <ClCompile Include="3_run.c" />
+    <ClCompile Include="4_longest_run.c" />
+    <ClCompile Include="5_binary_matrix_rank.c" />
+    <ClCompile Include="15_dft.c" />
+    <ClCompile Include="6_non-overlapping_tmpl.c" />
+    <ClCompile Include="7_overlapping_tmpl.c" />
+    <ClCompile Include="8_maurer_universal.c" />
+    <ClCompile Include="9_approximate_entropy.c" />
+    <ClCompile Include="aes_128_r2.c" />
+    <ClCompile Include="aes_256_crt.c" />
+    <ClCompile Include="ca_01_differential.c" />
+    <ClCompile Include="ca_02_impossible_differential.c" />
+    <ClCompile Include="ca_03_truncated_differential.c" />
+    <ClCompile Include="ca_04_rectangle.c" />
+    <ClCompile Include="ca_05_linear.c" />
+    <ClCompile Include="ca_06_higher-order differentials.c" />
+    <ClCompile Include="ca_07_related_key.c" />
+    <ClCompile Include="ca_08_meet_in_the_middle.c" />
+    <ClCompile Include="ca_09_integral.c" />
+    <ClCompile Include="ca_10_div_prop_cube_attacks.c" />
+    <ClCompile Include="ca_11_invariant_subspace.c" />
+    <ClCompile Include="ca_12_slide_rotational.c" />
+    <ClCompile Include="ca_13_algebraic_sat_smt.c" />
+    <ClCompile Include="ca_14_mask_recovery.c" />
+    <ClCompile Include="ca_15_dfa.c" />
+    <ClCompile Include="ca_16_timing.c" />
+    <ClCompile Include="ca_17_dpa.c" />
+    <ClCompile Include="ca_18_tvla.c" />
+    <ClCompile Include="ca_19_hamming.c" />
+    <ClCompile Include="ca_20_differential_linear.c" />
+    <ClCompile Include="ca_framework.c" />
+    <ClCompile Include="chacha20.c" />
+    <ClCompile Include="cipher.c" />
+    <ClCompile Include="corpus.c" />
+    <ClCompile Include="cryptanalysis.c" />
+    <ClCompile Include="di_01_header_tampering.c" />
+    <ClCompile Include="di_02_message_tampering.c" />
+    <ClCompile Include="di_03_size_tolerance.c" />
+    <ClCompile Include="di_07_repet_period_5.c" />
+    <ClCompile Include="di_10_avalanche.c" />
+    <ClCompile Include="di_04_repet_all_repeat.c" />
+    <ClCompile Include="di_05_repet_period_2.c" />
+    <ClCompile Include="di_06_repet_period_3.c" />
+    <ClCompile Include="di_08_repet_low_entropy.c" />
+    <ClCompile Include="di_09_key_dependence.c" />
+    <ClCompile Include="di_framework.c" />
+    <ClCompile Include="di_main.c" />
+    <ClCompile Include="nist_framework.c" />
+    <ClCompile Include="perf_framework.c" />
+    <ClCompile Include="trace.c" />
+    <ClCompile Include="fenecs.c" />
+    <ClCompile Include="Kuznyechik.c" />
+    <ClCompile Include="main.c" />
+    <ClCompile Include="nist.c" />
+    <ClCompile Include="nist_math.c" />
+    <ClCompile Include="performance.c" />
+    <ClCompile Include="platform_abstraction.c" />
+    <ClCompile Include="prng.c" />
+    <ClCompile Include="13_serial.c" />
+    <ClCompile Include="stat.c" />
+    <ClCompile Include="trivium.c" />
+    <ClCompile Include="verify_hash512.c" />
+    <ClCompile Include="verify_trivium.c" />
+    <ClCompile Include="worst_case.c" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="benchmark.h" />
+    <ClInclude Include="ca_framework.h" />
+    <ClInclude Include="cipher.h" />
+    <ClInclude Include="cryptanalysis.h" />
+    <ClInclude Include="di_framework.h" />
+    <ClInclude Include="nist_framework.h" />
+    <ClInclude Include="perf_framework.h" />
+    <ClInclude Include="report.h" />
+    <ClInclude Include="trace.h" />
+    <ClInclude Include="nist_math.h" />
+    <ClInclude Include="non_overlapping_template_tables.h" />
+    <ClInclude Include="platform_abstraction.h" />
+    <ClInclude Include="prng.h" />
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>16.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{c763d26c-895b-40be-8b79-34e5d033523c}</ProjectGuid>
+    <RootNamespace>benchmark</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <SccProjectName>"$/Fenecs", BAAAAAAA</SccProjectName>
+    <SccLocalPath>..\..</SccLocalPath>
+    <SccProvider>MSSCCI:Microsoft Visual SourceSafe</SccProvider>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v142</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v142</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <LinkIncremental>true</LinkIncremental>
+    <TargetName>$(ProjectName)d</TargetName>
+    <OutDir>$(SolutionDir)bin\</OutDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <LinkIncremental>false</LinkIncremental>
+    <OutDir>$(SolutionDir)bin\</OutDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>FENECS_IMPORTS;_CRT_SECURE_NO_WARNINGS;NO_EXCURSION_SELFTEST;_WINDOWS;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard_C>stdc17</LanguageStandard_C>
+      <AdditionalIncludeDirectories>..\..\inc;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <OpenMPSupport>true</OpenMPSupport>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>$(SolutionDir)lib\$(LibrariesArchitecture)\</AdditionalLibraryDirectories>
+      <StackReserveSize>65535</StackReserveSize>
+      <StackCommitSize>65535</StackCommitSize>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>FENECS_IMPORTS;_CRT_SECURE_NO_WARNINGS;_WINDOWS;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard_C>stdc17</LanguageStandard_C>
+      <AdditionalIncludeDirectories>..\..\inc;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OpenMPSupport>true</OpenMPSupport>
+      <AdditionalOptions>/openmp:llvm %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>$(SolutionDir)lib\$(LibrariesArchitecture)\</AdditionalLibraryDirectories>
+      <StackReserveSize>65535</StackReserveSize>
+      <StackCommitSize>65535</StackCommitSize>
+    </Link>
+  </ItemDefinitionGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
