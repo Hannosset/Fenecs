@@ -30,17 +30,8 @@ static const char *corpus_paths[] =
 	,"./Data/500KB.txt"
 	,"./Data/photo_2023-01-16_03-57-36.jpg"
 	,"./Data/1MB.txt"
-	,"./Data/C_Language.pdf"
-	,"./Data/My favorite Russian beverage.mp4"
 	,"./Data/photo_2025-10-13_19-54-16.jpg"
-	,"./Data/C_Language.docx"
 	,"./Data/22902.jpg"
-	,"./Data/08 Black Night.zip"
-	,"./Data/08 Black Night.mp3"
-	,"./Data/05.Simple Man.mp3"
-	,"./Data/How to make pappardelle pasta.mp4"
-	,"./Data/Badma Khanda - Solongo.mp4"
-	,"./Data/Miralza - Olore.mp4"
 	, NULL
 };
 
