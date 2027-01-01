@@ -6,6 +6,11 @@ The library encrypts and decrypts buffers and files with a password, verifies in
 embedded message hash and CRC, protects against side-channel analysis, and can serialize an
 encrypted state to memory or to a file so it can be stored and reopened later.
 
+## Paper
+
+The design whitepaper is published on IACR ePrint:
+**[FENECS design whitepaper (IACR ePrint 2027/114985)](https://eprint.iacr.org/2027/114985)**
+
 ## Features
 
 - **Two cipher types** — `FENECS` (full: diffusion, permutation, Feistel) and `FENECS_LIGHT`
